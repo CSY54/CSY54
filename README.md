@@ -34,41 +34,14 @@
 </picture>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C436%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C445%20hrs%2049%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-253-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-254-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-654.38%20thousand%20lines%20of%20code-blue?style=flat)
 
-**I'm a Night 🦉** 
 
-```text
-🌞 Morning                133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.68 % 
-🌆 Daytime                228 commits         █████░░░░░░░░░░░░░░░░░░░░   20.02 % 
-🌃 Evening                621 commits         ██████████████░░░░░░░░░░░   54.52 % 
-🌙 Night                  157 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Taipei
-
-💬 Programming Languages: 
-Markdown                 5 hrs 3 mins        ███████░░░░░░░░░░░░░░░░░░   29.48 % 
-TypeScript               2 hrs 45 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
-YAML                     2 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
-TOML                     1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
-Python                   1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   06.35 % 
-
-🔥 Editors: 
-Claude Code              11 hrs 38 mins      █████████████████░░░░░░░░   67.73 % 
-Neovim                   5 hrs 32 mins       ████████░░░░░░░░░░░░░░░░░   32.27 % 
-```
-
-
- Last Updated on 2026-12-02 21:25:02 UTC
+ Last Updated on 2026-12-04 01:00:08 UTC
 <!--END_SECTION:waka-->
 
 <!--
