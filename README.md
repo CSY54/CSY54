@@ -38,10 +38,37 @@
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-254-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-654.38%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-654.36%20thousand%20lines%20of%20code-blue?style=flat)
+
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.74 % 
+🌆 Daytime                228 commits         █████░░░░░░░░░░░░░░░░░░░░   20.12 % 
+🌃 Evening                615 commits         ██████████████░░░░░░░░░░░   54.28 % 
+🌙 Night                  157 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.86 % 
+```
 
 
- Last Updated on 2026-12-04 01:00:08 UTC
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Taipei
+
+💬 Programming Languages: 
+Markdown                 7 hrs 17 mins       █████████░░░░░░░░░░░░░░░░   37.73 % 
+TypeScript               2 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
+Vue                      2 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
+YAML                     1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
+Python                   1 hr 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.36 % 
+
+🔥 Editors: 
+Claude Code              13 hrs 30 mins      █████████████████░░░░░░░░   69.93 % 
+Neovim                   5 hrs 48 mins       ████████░░░░░░░░░░░░░░░░░   30.07 % 
+```
+
+
+ Last Updated on 2026-12-05 07:20:36 UTC
 <!--END_SECTION:waka-->
 
 <!--
