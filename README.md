@@ -34,19 +34,19 @@
 </picture>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C450%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C451%20hrs%2041%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-84-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-654.36%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-654.40%20thousand%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.74 % 
-🌆 Daytime                228 commits         █████░░░░░░░░░░░░░░░░░░░░   20.12 % 
-🌃 Evening                615 commits         ██████████████░░░░░░░░░░░   54.28 % 
-🌙 Night                  157 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.86 % 
+🌞 Morning                133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.66 % 
+🌆 Daytime                228 commits         █████░░░░░░░░░░░░░░░░░░░░   19.98 % 
+🌃 Evening                623 commits         ██████████████░░░░░░░░░░░   54.60 % 
+🌙 Night                  157 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.76 % 
 ```
 
 
@@ -56,19 +56,19 @@
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Markdown                 7 hrs 16 mins       █████████░░░░░░░░░░░░░░░░   34.71 % 
-Python                   2 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
-TypeScript               2 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.47 % 
-Vue                      2 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   09.70 % 
-TOML                     1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
+Markdown                 7 hrs 40 mins       █████████░░░░░░░░░░░░░░░░   35.05 % 
+Python                   2 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.17 % 
+TypeScript               2 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.95 % 
+Vue                      2 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   09.29 % 
+TOML                     1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.14 % 
 
 🔥 Editors: 
-Claude Code              12 hrs 28 mins      ███████████████░░░░░░░░░░   59.55 % 
-Neovim                   8 hrs 28 mins       ██████████░░░░░░░░░░░░░░░   40.45 % 
+Claude Code              12 hrs 56 mins      ███████████████░░░░░░░░░░   59.12 % 
+Neovim                   8 hrs 56 mins       ██████████░░░░░░░░░░░░░░░   40.88 % 
 ```
 
 
- Last Updated on 2026-12-06 07:08:00 UTC
+ Last Updated on 2026-12-07 07:38:23 UTC
 <!--END_SECTION:waka-->
 
 <!--
