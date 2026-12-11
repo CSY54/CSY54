@@ -34,9 +34,9 @@
 </picture>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C456%20hrs%2033%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C457%20hrs%2045%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-44-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-40-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-654.63%20thousand%20lines%20of%20code-blue?style=flat)
 
@@ -56,19 +56,19 @@
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Markdown                 3 hrs 38 mins       ███████░░░░░░░░░░░░░░░░░░   27.60 % 
-Python                   2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.88 % 
-sshconfig                2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
-Vue                      1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
-TOML                     1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.08 % 
+Markdown                 3 hrs 25 mins       ███████░░░░░░░░░░░░░░░░░░   28.64 % 
+sshconfig                2 hrs 5 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
+Python                   1 hr 56 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.21 % 
+TOML                     1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.91 % 
+YAML                     45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
 
 🔥 Editors: 
-Neovim                   7 hrs 18 mins       ██████████████░░░░░░░░░░░   55.35 % 
-Claude Code              5 hrs 53 mins       ███████████░░░░░░░░░░░░░░   44.65 % 
+Neovim                   7 hrs 22 mins       ███████████████░░░░░░░░░░   61.66 % 
+Claude Code              4 hrs 35 mins       ██████████░░░░░░░░░░░░░░░   38.34 % 
 ```
 
 
- Last Updated on 2026-12-10 14:20:01 UTC
+ Last Updated on 2026-12-11 14:48:55 UTC
 <!--END_SECTION:waka-->
 
 <!--
