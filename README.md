@@ -34,19 +34,19 @@
 </picture>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C466%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C470%20hrs%2047%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-654.62%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-654.72%20thousand%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.59 % 
-🌆 Daytime                229 commits         █████░░░░░░░░░░░░░░░░░░░░   19.95 % 
-🌃 Evening                629 commits         ██████████████░░░░░░░░░░░   54.79 % 
-🌙 Night                  157 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
+🌞 Morning                133 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.35 % 
+🌆 Daytime                229 commits         █████░░░░░░░░░░░░░░░░░░░░   19.54 % 
+🌃 Evening                653 commits         ██████████████░░░░░░░░░░░   55.72 % 
+🌙 Night                  157 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.40 % 
 ```
 
 
@@ -56,19 +56,19 @@
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Markdown                 5 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   36.87 % 
-YAML                     1 hr 36 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
-TypeScript               1 hr 31 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.26 % 
-sshconfig                56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.39 % 
-TOML                     46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
+Markdown                 6 hrs 36 mins       ███████████░░░░░░░░░░░░░░   42.64 % 
+TypeScript               1 hr 48 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
+YAML                     1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
+Other                    1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
+sshconfig                56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.11 % 
 
 🔥 Editors: 
-Claude Code              9 hrs 56 mins       █████████████████░░░░░░░░   67.09 % 
-Neovim                   4 hrs 52 mins       ████████░░░░░░░░░░░░░░░░░   32.91 % 
+Claude Code              10 hrs 38 mins      █████████████████░░░░░░░░   68.69 % 
+Neovim                   4 hrs 50 mins       ████████░░░░░░░░░░░░░░░░░   31.31 % 
 ```
 
 
- Last Updated on 2026-12-15 19:32:09 UTC
+ Last Updated on 2026-12-16 11:58:44 UTC
 <!--END_SECTION:waka-->
 
 <!--
